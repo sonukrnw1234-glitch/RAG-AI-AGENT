@@ -1,0 +1,34 @@
+
+streamlit # frontend
+python-dotenv # Loads environment variables from the .env file.
+beautifulsoup4 # Used to extract clean text from HTML content.
+# Removes unnecessary HTML tags from PDF-extracted text.
+
+# LangChain
+langchain
+# Main LangChain framework.
+# Provides agent creation, tool integration and LLM interaction.
+langchain-community
+# Provides community integrations and document loaders.
+# Used here for PyPDFLoader to load PDF documents.
+
+langchain-text-splitters
+# Splits large PDF documents into smaller text chunks.
+# Used with RecursiveCharacterTextSplitter.
+langchain-huggingface
+# Provides pretrained sentence embedding models.
+# Used with all-MiniLM-L6-v2 to generate semantic embeddings.
+langchain-groq
+langchain-chroma
+# Integrates ChromaDB with LangChain.
+# Stores document embeddings and performs similarity search.
+
+
+# LangGraph for memory
+langgraph
+
+# PDF Processing
+pypdf
+
+# Embeddings
+sentence-transformers
